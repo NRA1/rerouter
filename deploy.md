@@ -12,7 +12,7 @@ Output: `build/libs/rerouter.jar`
 
 ```bash
 mkdir -p ~/.config/systemd/user
-cp systemd/rerouter.{service,timer} ~/.cogit pwdnfig/systemd/user/
+cp systemd/rerouter.{service,timer} ~/.config/systemd/user/
 systemctl --user daemon-reload
 systemctl --user enable --now rerouter.timer
 ```
