@@ -5,6 +5,6 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/java -jar /home/alpha/Documents/Projects/rerouter/build/libs/rerouter.jar
+ExecStart=/usr/bin/java -jar /opt/rerouter/build/libs/rerouter.jar
 StandardOutput=journal
 StandardError=journal
